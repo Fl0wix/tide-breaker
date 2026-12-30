@@ -16,7 +16,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.tidebreaker.TideBreaker"
+			"com.tidebreaker.TideBreakerMod"
 		],
 		"client": [
 			"com.tidebreaker.client.TideBreakerClient"
